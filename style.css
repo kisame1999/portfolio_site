@@ -1,0 +1,221 @@
+/* ===========================
+   Fonte e cores gerais
+=========================== */
+body {
+    font-family: 'Georgia', serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121212;
+    color: #e0d8c0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ===========================
+   Container centralizado
+=========================== */
+main {
+    flex: 1;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+header .ficha-item {
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.ficha-item {
+    max-width: 800px;
+    margin: 15px auto;
+    padding: 15px 20px;
+    border: 2px solid #bb8c2d;
+    border-radius: 12px;
+    background-color: #2a2a2a;
+    box-shadow: inset 0 0 10px #000;
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+}
+
+.ficha-item:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 15px #bb8c2d;
+}
+
+.ficha-item::before {
+    content: "🛡️";
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    font-size: 24px;
+}
+
+.ficha-titulo {
+    font-family: 'Cinzel', serif;
+    font-size: 1.2em;
+    color: #ffd700;
+    margin-bottom: 5px;
+}
+
+.ficha-descricao {
+    margin-bottom: 10px;
+    color: #f5e0b7;
+}
+
+.ficha-data {
+    font-size: 0.9em;
+    color: #d4c08e;
+}
+
+/* ===========================
+   Barras de atributos
+=========================== */
+.barra-container {
+    background-color: #3a3a3a;
+    border-radius: 8px;
+    height: 15px;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+.barra {
+    height: 100%;
+    background-color: #bb8c2d;
+    border-radius: 8px;
+    transition: width 0.6s ease;
+}
+
+/* ===========================
+   Listas de habilidades/cursos
+=========================== */
+.habilidades {
+    list-style-type: none;
+    margin-left: 0;
+    padding-left: 0;
+}
+
+.habilidades li {
+    color: #e0d8c0;
+    margin-bottom: 5px;
+}
+
+.habilidades li::before {
+    content: "📜";
+    margin-right: 8px;
+}
+
+/* ===========================
+   Navegação
+=========================== */
+nav {
+    background-color: #1c1c1c;
+    padding: 15px 0;
+    border-bottom: 2px solid #bb8c2d;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    color: #e0d8c0;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: 'Cinzel', serif;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #bb8c2d;
+}
+
+/* ===========================
+   Cabeçalho
+=========================== */
+header .ficha-item h1 {
+    font-family: 'Cinzel', serif;
+    color: #ffd700;
+    text-shadow: 2px 2px 4px #000;
+    text-align: center;
+}
+
+/* ===========================
+   Formulário RPG (Contato)
+=========================== */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 450px;
+    margin: 20px auto;
+    gap: 15px;
+}
+
+form label {
+    color: #ffd700;
+    font-weight: bold;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #bb8c2d;
+    border-radius: 8px;
+    background-color: #1e1e1e;
+    color: #e0d8c0;
+    font-family: 'Georgia', serif;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #bb8c2d;
+    color: #1e1e1e;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #ffd700;
+    color: #000;
+    transform: scale(1.05);
+}
+
+#mensagemEnvio {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #00ff00;
+}
+
+/* ===========================
+   Links de Portfólio
+=========================== */
+.ficha-item a {
+    display: block;
+    text-decoration: none;
+    color: #e0d8c0;
+    background-color: #2a2a2a;
+    border: 2px solid #bb8c2d;
+    border-radius: 12px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    font-family: 'Georgia', serif;
+    transition: transform 0.3s, box-shadow 0.3s, color 0.3s, background-color 0.3s;
+}
+
+.ficha-item a:hover {
+    transfor
